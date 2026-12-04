@@ -62,6 +62,7 @@ For when you need to run a retrospective with a distributed team over the intern
 * [RetroTool](https://retrotool.io) 💰 - Simple, fun and flexible tool for remote retrospectives used by thousands of people around the world.
 * [ScatterSpoke](https://www.scatterspoke.com) 💰 - Distributed retrospective board with export functionality.
 * [Scrumlr.io](https://scrumlr.io) 🆓 - An open-source and well-designed web app for collaborative online retrospectives, featuring timers, voting capabilities, and the option to use the entire app anonymously.
+* [Slatebox](https://slatebox.com/how-to/team-retro/) 💰 - Open-source (MIT) team canvas with a free Retro board (Went well, Change, Try) that guests can join without an account.
 * [Sprint Boards](https://sprintboards.io) 💰 - Modern retrospective tool for Agile developers with support for third party services including Trello and Jira.
 * [Teaminal](https://www.teaminal.com/) 💰 - Async standup, retro, and sprint planning tool for distributed teams.
 * [TeamRetro](https://www.teamretro.com/) 💰 - Distributed retrospective tools with multiple activities, action tracking and automated idea grouping.
