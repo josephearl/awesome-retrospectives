@@ -51,7 +51,6 @@ For when you need to run a retrospective with a distributed team over the intern
 * [Hybrid Pointing Rehearsal Record](https://light-tracer.com/wp-content/uploads/2026/10/hybrid-pointing-rehearsal-record-open-v1.pdf) 🆓 - Blank two-page worksheet for checking shared-screen, room and recorded pointing cues before a hybrid retrospective with slides (CC BY 4.0; AI-assisted, published by Light Tracer).
 * [Ideaboardz](https://ideaboardz.com) 🆓 - Distributed retrospective board with voting and export functionality.
 * [Kudobox](https://kudobox.co) 🆓 - Share Kudo cards on Twitter.
-* [Metro Retro](https://metroretro.io/) 💰 - Distributed retrospective tools with a number of retrospective activities.
 * [Parabol](https://www.parabol.co/) 💰 - Open-source retrospective tool with integrations to GitHub, Jira, and Slack with commercial options available.
 * [Postfacto](https://pivotal.github.io/postfacto/) 🆓 - Open-source and self-hosted retro tool aimed at helping remote teams.
 * [QuickRetro](https://quickretro.app/) 🆓 - Free, open-source, self-hosted, feature-packed app for conducting sprint retro meeting online with mobile friendly UI. 
@@ -65,6 +64,7 @@ For when you need to run a retrospective with a distributed team over the intern
 * [ScatterSpoke](https://www.scatterspoke.com) 💰 - Distributed retrospective board with export functionality.
 * [Scrumlr.io](https://scrumlr.io) 🆓 - An open-source and well-designed web app for collaborative online retrospectives, featuring timers, voting capabilities, and the option to use the entire app anonymously.
 * [Slatebox](https://slatebox.com/how-to/team-retro/) 💰 - Open-source (MIT) team canvas with a free Retro board (Went well, Change, Try) that guests can join without an account.
+* [Spreo](https://spreo.io/) 💰 - Online whiteboard for retrospectives, planning and other team meetings, with 150+ templates. Formerly Metro Retro.
 * [Sprint Boards](https://sprintboards.io) 💰 - Modern retrospective tool for Agile developers with support for third party services including Trello and Jira.
 * [Teaminal](https://www.teaminal.com/) 💰 - Async standup, retro, and sprint planning tool for distributed teams.
 * [TeamRetro](https://www.teamretro.com/) 💰 - Distributed retrospective tools with multiple activities, action tracking and automated idea grouping.
