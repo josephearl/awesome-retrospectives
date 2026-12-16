@@ -41,6 +41,7 @@ For when you need ideas for retrospective activities:
 For when you need to run a retrospective with a distributed team over the internet (🆓 = totally free, 💰 = paid plan may be required to access some features):
 
 * [Confluence](https://confluence.atlassian.com/doc/retrospective-blueprint-427623496.html) 💰 - Content collaboration software with retrospective templates.
+* [DotVote](https://dotvote.app) 💰 - Dot voting board for retrospectives and team decisions, with ready-made retro templates; most features are free and no sign-up is needed to create a board or vote.
 * [EasyRetro](https://easyretro.io) 💰 - Distributed retrospective board with voting.
 * [Echometer](https://echometerapp.com) 💰 - Beginner-friendly, psychology-based retrospective & team health check tool.
 * [Evetro](https://evetro.com) 💰 - Digital and mobile friendly retrospective tool, offering a great set of tools that can be used within a retro; timers, voting, anonymousity, actions and much more!
