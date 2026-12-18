@@ -68,6 +68,7 @@ For when you need to run a retrospective with a distributed team over the intern
 * [Sprint Boards](https://sprintboards.io) 💰 - Modern retrospective tool for Agile developers with support for third party services including Trello and Jira.
 * [Teaminal](https://www.teaminal.com/) 💰 - Async standup, retro, and sprint planning tool for distributed teams.
 * [TeamRetro](https://www.teamretro.com/) 💰 - Distributed retrospective tools with multiple activities, action tracking and automated idea grouping.
+* [Teamtropolis](https://teamtropolis.com/) 🆓 - Isometric browser world where teams run guided retrospectives, dailies, planning poker and 1:1 feedback (Spanish UI today).
 * [TeleRetro](https://www.teleretro.com) 💰 - Distributed retrospective tool with ice-breaker music, gifs and emojis.
 * [Trello](https://trello.com) 💰 - Boards, lists, and cards.
 
