@@ -35,6 +35,7 @@ For when you need ideas for retrospective activities:
 * [Kudo Cards](https://management30.com/practice/kudo-box/) - A practice for continuously sharing feedback and building intrinsic motivation.
 * [Gamestorming](https://gamestorming.com) - A collection of games and tools.
 * [Retrospective Questions](https://www.parabol.co/resources/retrospective-questions/) - A collection of facilitator questions to use in retrospectives
+* [Sprint Retrospective Template](https://dutify.cloud/sprint-retrospective-template/?utm_source=github&utm_medium=referral&utm_campaign=awesome-retrospectives) - A free copyable Markdown agenda that reviews last sprint's actions first and ends with at most three owned action items.
 
 ## Distributed Retrospective Tools
 
