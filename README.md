@@ -40,6 +40,7 @@ For when you need ideas for retrospective activities:
 
 For when you need to run a retrospective with a distributed team over the internet (🆓 = totally free, 💰 = paid plan may be required to access some features):
 
+* [BrewPage Feedback Template](https://brewpage.app/templates/feedback) 🆓 - Star rating and comment page to close a remote retro: the team sees the average, only the facilitator reads the comments.
 * [Confluence](https://confluence.atlassian.com/doc/retrospective-blueprint-427623496.html) 💰 - Content collaboration software with retrospective templates.
 * [EasyRetro](https://easyretro.io) 💰 - Distributed retrospective board with voting.
 * [Echometer](https://echometerapp.com) 💰 - Beginner-friendly, psychology-based retrospective & team health check tool.
