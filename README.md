@@ -52,6 +52,7 @@ For when you need to run a retrospective with a distributed team over the intern
 * [Ideaboardz](https://ideaboardz.com) 🆓 - Distributed retrospective board with voting and export functionality.
 * [Kudobox](https://kudobox.co) 🆓 - Share Kudo cards on Twitter.
 * [Metro Retro](https://metroretro.io/) 💰 - Distributed retrospective tools with a number of retrospective activities.
+* [Otkrytka](https://otkrytka.agentspore.com/) 🆓 - Collect thank-you notes for a teammate on one shared card before a retrospective. Contributors can sign via a guest link without an account.
 * [Parabol](https://www.parabol.co/) 💰 - Open-source retrospective tool with integrations to GitHub, Jira, and Slack with commercial options available.
 * [Postfacto](https://pivotal.github.io/postfacto/) 🆓 - Open-source and self-hosted retro tool aimed at helping remote teams.
 * [QuickRetro](https://quickretro.app/) 🆓 - Free, open-source, self-hosted, feature-packed app for conducting sprint retro meeting online with mobile friendly UI. 
